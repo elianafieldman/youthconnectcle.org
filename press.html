@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Press | Youth Connect CLE</title>
+  <meta name="description" content="Press coverage of Youth Connect CLE and the Find Your Thing Fair."/>
+  <meta name="author" content="Youth Connect CLE"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:title" content="Press | Youth Connect CLE"/>
+  <meta property="og:description" content="Press coverage of Youth Connect CLE and the Find Your Thing Fair."/>
+  <meta property="og:url" content="https://youthconnectcle.org/press.html"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://youthconnectcle.org/press.html"/>
+  <link rel="icon" type="image/png" href="youth_connect_cle_logo_mark.png"/>
+  <link rel="apple-touch-icon" href="youth_connect_cle_logo_mark.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=1"/>
+</head>
+<body>
+
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup">
+    <button class="popup-close" onclick="closePopup()" aria-label="Close">&#x2715;</button>
+    <div id="popup-form-content">
+      <div class="popup-eyebrow">Youth Connect CLE</div>
+      <h3>Be the first to know.</h3>
+      <p class="popup-sub">The first Find Your Thing Fair is in the books. Drop your email and we'll tell you about the next fair and other teen events around Cleveland.</p>
+      <form class="popup-form" id="popup-email-form" action="https://formspree.io/f/xeednvzw" method="POST">
+        <input type="hidden" name="source" value="popup"/>
+        <input type="email" name="email" placeholder="your@email.com" required/>
+        <button type="submit">Count me in</button>
+      </form>
+      <p class="popup-note" style="margin-top: 1rem; font-size: 0.8rem; color: var(--ink-muted);">No spam, we promise.</p>
+    </div>
+    <div class="popup-success" id="popup-success">
+      <div style="font-size:2rem;margin-bottom:0.75rem;">&#127881;</div>
+      <div class="popup-success-title">You're on the list!</div>
+      <div class="popup-success-text">Keep an eye on your inbox. We'll be in touch about what's next.</div>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Youth Connect CLE<span>.</span></a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <ul class="nav-links">
+    <li><a href="fair.html">The Fair</a></li>
+    <li><a href="press.html" class="active" aria-current="page">Press</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="directory.html">Org Directory</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="get-involved.html" class="nav-cta">Get Involved</a></li>
+  </ul>
+</nav>
+
+<main class="bg-paper">
+<section class="press" id="press">
+  <div class="press-inner fade-up">
+    <div class="section-tag">In the Press</div>
+    <h2>In the news.</h2>
+    <div class="press-list" id="press-list"></div>
+    <p class="press-contact">Writing about teen connection in Cleveland? <a href="get-involved.html">Get in touch.</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <a href="index.html" class="footer-logo">Youth Connect CLE<span>.</span></a>
+      <div class="footer-tagline">Teen connection. Real community.</div>
+    </div>
+    <div class="footer-links">
+      <a href="fair.html">The Fair</a>
+      <a href="press.html">Press</a>
+      <a href="events.html">Events</a>
+      <a href="directory.html">Org Directory</a>
+      <a href="about.html">About</a>
+      <a href="about.html#pending">What's Next</a>
+      <a href="get-involved.html">Get Involved</a>
+      <button type="button" class="footer-signup" onclick="openPopup()">Join the email list</button>
+    </div>
+    <div class="social-links">
+      <a href="https://instagram.com/youthconnectcle" target="_blank" rel="noopener" aria-label="Instagram, @youthconnectcle" title="@youthconnectcle"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 Youth Connect CLE.<br>All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="config.js?v=1"></script>
+<script src="site.js?v=1"></script>
+</body>
+</html>
